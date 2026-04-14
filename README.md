@@ -17,7 +17,7 @@ Two distinct angles of incidence are studied and compared: **normal (perpendicul
 
 ```
 .
-├── TPC2_NunoEusebio.ipynb       # Main simulation notebook
+├── Quantum-Wave-Packet-Diffraction-Through-a-Double-Slit-Numerical-Simulation-Using-ADI-Method.ipynb       # Main simulation notebook
 ├── README.md                    # This file
 ├── figures/                     # All static output figures
 │   ├── gaussian_wave_packet.png
